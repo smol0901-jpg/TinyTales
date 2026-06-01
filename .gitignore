@@ -1,0 +1,16 @@
+# Godot
+.godot/
+*.import
+
+# Build
+build/
+*.exe
+*.pck
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

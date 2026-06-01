@@ -1,2 +1,38 @@
-# TinyTales
-2.5D kids game with graphics, sound and powerful mechanics. Built with Godot engine.
+# 🎮 TinyTales
+
+2.5D детская игра на Godot Engine.
+
+## Технические детали
+
+- **Движок:** Godot 4.2+
+- **Графика:** 2.5D (2D спрайты в 3D пространстве)
+- **Звук:** Встроенная аудио система Godot
+- **Логика:** GDScript
+
+## Управление
+
+- Стрелки / WASD — движение
+- Пробел — прыжок
+
+## Структура проекта
+
+```
+TinyTales/
+├── scenes/          # Сцены
+├── scripts/         # Скрипты
+├── assets/          # Графика и звук
+│   ├── sprites/
+│   ├── audio/
+│   └── fonts/
+└── resources/       # Ресурсы (уровни, предметы)
+```
+
+## Как запустить
+
+1. Скачай Godot 4.2+ с [godotengine.org](https://godotengine.org)
+2. Открой проект в Godot
+3. Нажми F5 для запуска
+
+## Лицензия
+
+MIT
